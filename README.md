@@ -18,6 +18,16 @@ DeepSeek Harness 开机动画插件。装进 DSH 后：打开 DSH 冷启动时�
 
 ## 安装
 
+`ash
+# 从 GitHub 安装
+dsh plugin --profile desktop add github:JQadoreQi/dsh-boot-film
+
+# 从 npm 安装（npm publish 之后可用）
+dsh plugin --profile desktop add dsh-boot-film
+`
+
+也可以在 DSH 插件市场搜索 dsh-boot-film 安装。
+
 - 直接在 DSH 插件市场搜索「dsh开机动画」安装
 - 或手动：把整个 dsh-boot-film 文件夹放到 DSH 的插件目录（或 ~/.dsh/profiles/desktop/node_modules/），重启 DSH
 
