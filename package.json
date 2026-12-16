@@ -1,6 +1,6 @@
 {
   "name": "dsh-boot-film",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "displayName": "dsh开机动画",
   "description": "dsh开机动画 — DeepSeek Harness 开机动画插件：透明开场、点击开播、冷启动检测、26 个可自定义音效槽位与用户名",
   "icon": "assets/icon.png",
