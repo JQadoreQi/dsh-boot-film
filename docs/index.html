@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>dsh开机动画 · DeepSeek Harness 开机动画插件</title>
+<meta name="description" content="dsh开机动画：DeepSeek Harness 的开机动画插件。透明开场、点击开播、26 个可自定义音效槽位、内嵌控制台与可配置用户名。">
+<link rel="icon" href="icon.png">
+<style>
+  :root{--bg:#070b16;--panel:#0f162b;--line:#243356;--txt:#dce7ff;--mute:#8fa3cf;--acc:#5f9bff;--acc2:#9fc4ff}
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.65 "Microsoft YaHei UI","PingFang SC","Segoe UI",system-ui,sans-serif}
+  a{color:var(--acc2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#101b38,#0a1122)}
+  .bar{display:flex;align-items:center;gap:14px;padding:18px 0}
+  .logo{width:52px;height:52px;border-radius:14px;border:1px solid #3a4d86;object-fit:cover;box-shadow:0 0 26px rgba(95,155,255,.35)}
+  .brand b{font-size:20px;letter-spacing:.5px}
+  .brand small{display:block;color:var(--mute);font-size:12px}
+  .nav{margin-left:auto;display:flex;gap:16px;font-size:13px;color:var(--mute)}
+  main{padding:34px 0 60px}
+  h1{font-size:34px;line-height:1.25;margin:0 0 10px;letter-spacing:.5px}
+  h2{font-size:20px;margin:38px 0 12px}
+  .lead{color:#c6d5f5;font-size:16px;max-width:760px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+  .chip{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--acc2);background:#0d1630}
+  .shot{margin:26px 0 0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+  .shot img{display:block;width:100%;height:auto}
+  .cap{color:var(--mute);font-size:12px;padding:8px 12px;border-top:1px solid var(--line);background:#0b1226}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .card b{display:block;margin-bottom:6px;color:#fff}
+  .card p{margin:0;color:var(--mute);font-size:13.5px}
+  pre{background:#0b1226;border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow:auto;font:13px/1.6 ui-monospace,Consolas,monospace;color:#cfe0ff}
+  code{font:13px ui-monospace,Consolas,monospace}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .two figure{margin:0}
+  .two img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+  .two figcaption{color:var(--mute);font-size:12px;margin-top:6px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px}
+  th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}
+  th{color:var(--acc2);font-weight:600}
+  footer{border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;padding:22px 0 40px}
+  @media (max-width:720px){.two{grid-template-columns:1fr}h1{font-size:26px}.nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <img class="logo" src="icon.png" alt="dsh开机动画 图标">
+  <div class="brand"><b>dsh开机动画</b><small>DeepSeek Harness · 开机动画插件 · npm: dsh-boot-film</small></div>
+  <nav class="nav">
+    <a href="#features">功能</a><a href="#console">控制台</a><a href="#install">安装</a><a href="#faq">说明</a>
+    <a href="https://github.com/JQadoreQi/dsh-boot-film" rel="noopener">GitHub</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <h1>打开 DSH，先看一段启动影片。</h1>
+  <p class="lead">装进 DeepSeek Harness 的开机动画：透明开场（桌面上只有一只鲸鱼）→ 点击开播 → 代码隧道、加载界面、角色成像、主标题 → 播完自动淡出交给会话窗口。附带内嵌控制台，拖入音效即可实时替换。</p>
+  <div class="chips">
+    <span class="chip">冷启动才播</span><span class="chip">透明开场 · 可看到桌面</span>
+    <span class="chip">26 个音效槽位</span><span class="chip">内嵌控制台 · 实时预览</span>
+    <span class="chip">自定义用户名</span><span class="chip">MIT</span>
+  </div>
+
+  <div class="shot">
+    <img src="console.jpg" alt="dsh开机动画控制台界面：上方 26 个音效槽位，下方实时预览播放器">
+    <div class="cap">控制台：上方 26 个音效槽位（可拖入音频），下方实时预览播放器（可拖动时间轴试听）</div>
+  </div>
+
+  <h2 id="features">功能</h2>
+  <div class="grid">
+    <div class="card"><b>透明开场 + 点击开播</b><p>启动时先是一段真正的 alpha 通道画面，桌面上只有鲸鱼和一圈细环；点击后才开始播放。</p></div>
+    <div class="card"><b>冷启动判定</b><p>只有真正冷启动才播：关窗但后台进程仍在时不播；后台进程重启后才会再播。</p></div>
+    <div class="card"><b>片尾淡出交棒</b><p>最后一段画布渐隐，背后的 DSH 会话窗口直接接手，中间没有黑场。</p></div>
+    <div class="card"><b>可自定义用户名</b><p>17 秒处 CONFIRM 下方的名字：留空只显示居中的 CONFIRM，填写后显示 CONFIRM · 用户名。</p></div>
+    <div class="card"><b>26 个音效槽位</b><p>每个槽位对应画面里的一个动作与时间点，拖入 wav/mp3/ogg/m4a/aac/flac 即刻填入或替换。</p></div>
+    <div class="card"><b>实时预览</b><p>控制台下方就是播放器：播放、重播、拖动时间轴，改完音效立刻能听能看。</p></div>
+  </div>
+
+  <h2 id="console">控制台</h2>
+  <div class="two">
+    <figure><img src="confirm-empty.jpg" alt="用户名留空时，17 秒处 CONFIRM 居中"><figcaption>用户名留空：CONFIRM 居中</figcaption></figure>
+    <figure><img src="confirm-filled.jpg" alt="填写用户名后，显示 CONFIRM · 用户名"><figcaption>填写用户名：CONFIRM · 用户名</figcaption></figure>
+  </div>
+
+  <h2 id="install">安装</h2>
+  <p class="lead">在 DSH 插件市场搜索「dsh开机动画」或 <code>dsh-boot-film</code> 安装；也可以手动装：</p>
+<pre>dsh plugin add dsh-boot-film</pre>
+  <p class="lead">手动方式：把仓库里的 <code>dsh-boot-film</code> 文件夹放进 DSH 的插件目录（如 <code>~/.dsh/profiles/desktop/node_modules/</code>），重启 DSH。</p>
+  <p class="lead">装好后，DSH 右下角出现「🎛 开机动画」按钮，点开即可配音效与用户名。</p>
+
+  <h2 id="faq">说明</h2>
+  <table>
+    <tr><th>项目</th><th>说明</th></tr>
+    <tr><td>动画时长</td><td>29.6 秒；片尾 28.0–29.56 秒淡出</td></tr>
+    <tr><td>音效格式</td><td>mp3 / wav / ogg / m4a / aac / flac（纯音频文件）</td></tr>
+    <tr><td>音效存放</td><td>保存在 DSH 的 IndexedDB 中，换窗口/重启仍保留</td></tr>
+    <tr><td>插件类型</td><td>cordis-plugin（宿主半 + 浏览器半）</td></tr>
+    <tr><td>许可</td><td>MIT</td></tr>
+  </table>
+</main>
+
+<footer><div class="wrap">
+  dsh开机动画 · <a href="https://github.com/JQadoreQi/dsh-boot-film" rel="noopener">github.com/JQadoreQi/dsh-boot-film</a> · MIT License · 本页为纯静态页面，无脚本、无外部字体、无统计
+</div></footer>
+</body>
+</html>
