@@ -1,0 +1,352 @@
+{
+ "_说明": "把音频文件放进本目录即可。文件名以槽位编号开头（如 04.mp3、04_任意名字.wav），支持 mp3/wav/ogg/m4a。time 单位秒（影片时间轴）。详见 ../docs/音效自定义指南.md",
+ "enabled": true,
+ "masterGain": 1,
+ "cues": [
+  {
+   "id": "00_ambience_loop",
+   "num": "00",
+   "name": "全程氛围底噪（循环）",
+   "times": [
+    0
+   ],
+   "gain": 1,
+   "loop": true,
+   "end": 28,
+   "note": "整片背景；可留空",
+   "file": "",
+   "keywords": "氛围 底噪 背景 环境 全程"
+  },
+  {
+   "id": "01_start_confirm",
+   "num": "01",
+   "name": "点击 logo 启动确认",
+   "times": [
+    0.2
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "LinkStart 配音同时，0.2 秒",
+   "file": "",
+   "keywords": "启动 开始 点击logo LinkStart 确认"
+  },
+  {
+   "id": "02_tunnel_riser",
+   "num": "02",
+   "name": "代码隧道上升扫频",
+   "times": [
+    4.5
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "代码隧道冲向白场，4.5–5.5 秒",
+   "file": "",
+   "keywords": "隧道 代码 上升 扫频 riser 开场"
+  },
+  {
+   "id": "03_whiteout_impact",
+   "num": "03",
+   "name": "白场冲击",
+   "times": [
+    5.5
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "白场切到黑色科幻界面的瞬间",
+   "file": "",
+   "keywords": "白场 冲击 白屏 impact 切换"
+  },
+  {
+   "id": "04_permission_card_in",
+   "num": "04",
+   "name": "权限卡片滑入",
+   "times": [
+    5.71
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "第1句 Access permission required",
+   "file": "",
+   "keywords": "权限 卡片 第一句 弹窗 滑入"
+  },
+  {
+   "id": "05_cursor_click",
+   "num": "05",
+   "name": "光标点击 ALLOW",
+   "times": [
+    7.5
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "7.5 秒点击，按钮变 GRANTED",
+   "file": "",
+   "keywords": "点击 鼠标 光标 允许 ALLOW click"
+  },
+  {
+   "id": "06_chip_dock",
+   "num": "06",
+   "name": "卡片缩成右侧勾（4次）",
+   "times": [
+    8,
+    9.95,
+    11.85,
+    11.94
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "右侧四个圆形勾依次亮起",
+   "file": "",
+   "keywords": "勾 圆圈 完成 对勾 缩小 chip 打勾"
+  },
+  {
+   "id": "07_identity_card_in",
+   "num": "07",
+   "name": "指纹卡片展开",
+   "times": [
+    7.75
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "第2句 Verifying identity",
+   "file": "",
+   "keywords": "身份 核验 指纹卡片 第二句"
+  },
+  {
+   "id": "08_fingerprint_scan",
+   "num": "08",
+   "name": "指纹扫描光带",
+   "times": [
+    8.5
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "8.5–9.3 秒，扫描线由上到下",
+   "file": "",
+   "keywords": "指纹 扫描 扫描线 scan"
+  },
+  {
+   "id": "09_matched_stamp",
+   "num": "09",
+   "name": "MATCHED 盖章",
+   "times": [
+    9.42
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "琥珀色盖章，建议短促有力",
+   "file": "",
+   "keywords": "盖章 MATCHED 匹配 印章 stamp"
+  },
+  {
+   "id": "10_card_collapse",
+   "num": "10",
+   "name": "指纹卡片收线",
+   "times": [
+    9.72
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "像显示器关机收成一条线",
+   "file": "",
+   "keywords": "收线 关机 卡片消失 关闭"
+  },
+  {
+   "id": "11_auth_card_in",
+   "num": "11",
+   "name": "授权卡片翻入",
+   "times": [
+    9.8
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "第3句 Reading authorizations",
+   "file": "",
+   "keywords": "授权 第三句 翻转 卡片"
+  },
+  {
+   "id": "12_toggle_on",
+   "num": "12",
+   "name": "开关打开（4次）",
+   "times": [
+    10.45,
+    10.58,
+    10.69,
+    10.79
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "TOOLS/MEMORY/VOICE/SAFETY 四个开关",
+   "file": "",
+   "keywords": "开关 toggle 拨动 滑动开关"
+  },
+  {
+   "id": "13_slider_drag",
+   "num": "13",
+   "name": "信任滑块拖动",
+   "times": [
+    10.95
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "10.95–11.35 秒，滑到 100%",
+   "file": "",
+   "keywords": "滑块 拖动 信任 slider"
+  },
+  {
+   "id": "14_ring_complete",
+   "num": "14",
+   "name": "圆环走满+冲击波",
+   "times": [
+    11.92
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "第4句 Authentication successful，最重要的一拍",
+   "file": "",
+   "keywords": "圆环 走满 完成 认证成功 第四句 冲击波 最重"
+  },
+  {
+   "id": "15_girl_flip",
+   "num": "15",
+   "name": "女孩 3D 翻转",
+   "times": [
+    12.1
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "12.1–13.4 秒",
+   "file": "",
+   "keywords": "女孩 翻转 3D 旋转 人像"
+  },
+  {
+   "id": "16_code_dissolve",
+   "num": "16",
+   "name": "人像拆成代码",
+   "times": [
+    13.4
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "13.4–14.6 秒，细碎数字扫过",
+   "file": "",
+   "keywords": "代码 拆解 溶解 数字 碎片"
+  },
+  {
+   "id": "17_title_typing",
+   "num": "17",
+   "name": "主标题逐字打出",
+   "times": [
+    14.9
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "第5句 Welcome to use DeepSeek Harness，约 2.5 秒键盘声（最重的一拍，建议优先放）",
+   "file": "",
+   "keywords": "标题 打字 键盘 欢迎 WELCOME 逐字"
+  },
+  {
+   "id": "18_logo_assemble",
+   "num": "18",
+   "name": "粒子汇聚",
+   "times": [
+    15
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "15.0–16.34 秒，渐强",
+   "file": "",
+   "keywords": "粒子 汇聚 聚合 渐强"
+  },
+  {
+   "id": "19_logo_lock",
+   "num": "19",
+   "name": "logo 定格 LOAD COMPLETE",
+   "times": [
+    16.34
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "双音玻璃钟 + 轻低频",
+   "file": "",
+   "keywords": "logo 定格 LOAD COMPLETE 钟 完成"
+  },
+  {
+   "id": "20_flash_riser",
+   "num": "20",
+   "name": "白闪前上升扫频",
+   "times": [
+    18.95
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "18.95–19.8 秒",
+   "file": "",
+   "keywords": "白闪 上升 扫频 前奏"
+  },
+  {
+   "id": "21_flash_impact",
+   "num": "21",
+   "name": "白闪冲击",
+   "times": [
+    19.8
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "logo 飞向左上角",
+   "file": "",
+   "keywords": "闪光 冲击 logo飞 爆发"
+  },
+  {
+   "id": "22_wire_growth",
+   "num": "22",
+   "name": "线框人物生长",
+   "times": [
+    20.1
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "20.1–23.0 秒，稀疏扫描点",
+   "file": "",
+   "keywords": "线框 生长 扫描点 人物"
+  },
+  {
+   "id": "23_scan_sweep",
+   "num": "23",
+   "name": "扫光 whoosh",
+   "times": [
+    23.1
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "23.1–23.7 秒，线框→人物",
+   "file": "",
+   "keywords": "扫光 whoosh 光扫 衔接"
+  },
+  {
+   "id": "24_title_reveal",
+   "num": "24",
+   "name": "结尾大标题 DeepSeek 渐显",
+   "times": [
+    25.4
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "25.4–27.4 秒，柔边擦除",
+   "file": "",
+   "keywords": "大标题 DeepSeek 渐显 结尾标题 出现"
+  },
+  {
+   "id": "25_outro",
+   "num": "25",
+   "name": "结尾淡出收束",
+   "times": [
+    27.3
+   ],
+   "gain": 1,
+   "loop": false,
+   "note": "27.3–28.6 秒画面淡出，衔接桌面",
+   "file": "",
+   "keywords": "结尾 淡出 收束 outro 桌面"
+  }
+ ]
+}
