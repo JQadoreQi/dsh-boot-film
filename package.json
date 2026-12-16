@@ -1,0 +1,56 @@
+{
+  "name": "dsh-boot-film",
+  "version": "1.0.0",
+  "displayName": "dsh开机动画",
+  "description": "dsh开机动画 — DeepSeek Harness 开机动画插件：透明开场、点击开播、冷启动检测、26 个可自定义音效槽位与用户名",
+  "icon": "assets/icon.png",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "sfx",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "boot-animation",
+    "splash",
+    "startup",
+    "cordis"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JQadoreQi/dsh-boot-film.git"
+  },
+  "homepage": "https://github.com/JQadoreQi/dsh-boot-film#readme",
+  "bugs": {
+    "url": "https://github.com/JQadoreQi/dsh-boot-film/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  },
+  "author": {
+    "name": "JiBuKESHI",
+    "url": "https://github.com/JQadoreQi"
+  }
+}
