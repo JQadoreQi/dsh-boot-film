@@ -173,7 +173,7 @@ if ($p) {
   'ok'
 } else { 'none' }`
   const r = spawnSync('powershell.exe', ['-NoProfile', '-NonInteractive', '-WindowStyle', 'Hidden', '-Command', ps], { encoding: 'utf8', windowsHide: true, timeout: 8000 })
-  log('dsh window action ' + code + ': ' + String(r.stdout || '').trim())
+  const out = String(r.stdout || '').trim(); log('dsh window action ' + code + ': ' + out); return out
 }
 
 // ---------------- 启动影片窗口 ----------------
@@ -308,9 +308,20 @@ app.whenReady().then(() => {
   if (IS_CONSOLE) { createConsole(); return }
 
   log('=== player start ===')
+function minimizeDshRetry() {
+  let n = 0
+  const tryOnce = () => {
+    n++
+    let r = ''
+    try { r = dshWindowAction(6) || '' } catch (e) {}
+    if (r === 'ok' || n >= 15) clearInterval(t)
+  }
+  const t = setInterval(tryOnce, 700)
+}
   ipcMain.on('film-ready', () => {
     log('film ready -> show with a slow fade-in')
     dshWindowAction(6)
+    minimizeDshRetry()
     startKeepTop()
     if (win && !win.isVisible()) {
       win.showInactive()
