@@ -305,6 +305,13 @@ ipcMain.handle('win:close', () => { try { consoleWin.close() } catch (e) {} })
 
 // ---------------- 生命周期 ----------------
 app.whenReady().then(() => {
+  try {
+    const reBounds = () => { try { if (win && !win.isDestroyed()) win.setBounds(screen.getPrimaryDisplay().bounds) } catch (e) {} }
+    screen.on('display-metrics-changed', reBounds)
+    screen.on('display-added', reBounds)
+    screen.on('display-removed', reBounds)
+  } catch (e) {}
+
   if (IS_CONSOLE) { createConsole(); return }
 
   log('=== player start ===')
